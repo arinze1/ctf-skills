@@ -172,7 +172,3 @@ pre-commit run --all-files
 | **Skill Security Audit** | Scans changed skills for dangerous patterns |
 | **Link Checker** | Validates all URLs in `.md` files |
 | **Lint Scripts** | Runs ruff and shellcheck on `scripts/` |
-
-## Responsible Use
-
-This repository documents offensive security techniques for **authorized CTF competitions, security research, and education only**. All contributors must adhere to the responsible use policy in [SECURITY.md](SECURITY.md). Never include real credentials, PII, or links to live malicious infrastructure.
