@@ -1,6 +1,4 @@
-# ctf-skills
 
-[Agent Skills](https://agentskills.io) for solving CTF challenges — web exploitation, binary pwn, crypto, reverse engineering, forensics, OSINT, and more. Works with any tool that supports the Agent Skills spec, including [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
 ## Installation
 
@@ -49,7 +47,7 @@ Use `--force` to reinstall everything regardless of what's already present. Inst
 The full package lists now live in [scripts/install_ctf_tools.sh](scripts/install_ctf_tools.sh).
 
 > [!TIP]
-> The `pat` mode shallow-clones [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) into `~/.ctf-tools/PayloadsAllTheThings` and links it at `ctf-web/payloads/PayloadsAllTheThings`. Bulk payloads stay out of git; technique files reference `ctf-web/pat-reference.md` with a few exemplar payloads inline.
+> The `pat` mode shallow-clones [PayloadsAllTheThings](https://github.com/arinze1/PayloadsAllTheThings) into `~/.ctf-tools/PayloadsAllTheThings` and links it at `ctf-web/payloads/PayloadsAllTheThings`. Bulk payloads stay out of git; technique files reference `ctf-web/pat-reference.md` with a few exemplar payloads inline.
 
 ### On-demand (during challenges)
 
@@ -79,32 +77,3 @@ Skills are loaded automatically based on context. You can also invoke the orches
 ```text
 /solve-challenge <challenge description or URL>
 ```
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and contribution guidelines.
-
-## Sponsors
-
-ctf-skills is maintained in my spare time. If it saves your team hours during a competition or a
-security assessment, you can [sponsor the project on GitHub](https://github.com/sponsors/ljagiello).
-
-- **$5/month** keeps the lights on and lists you in the thanks below.
-- **$25/month** adds your name and a link below.
-- **$100/month** puts your logo below.
-- **$1,500/month: featured sponsor.** A dedicated section near the top of this README with your
-  name, logo, a short description and a link, labelled "Sponsored". You draft the text, I approve
-  it. Three-month minimum, paid in advance; month to month or quarterly after that. Bank transfer
-  or GitHub Sponsors, invoice on request.
-
-Because ctf-skills serves a security-focused audience, I review every sponsor before accepting:
-expect questions about how your product handles access, credentials and data retention. API
-credits or discount codes for users are welcome in addition to a sponsorship, not instead of one.
-
-No sponsor yet. Be the first.
-
-## License
-
-MIT
-
-Created by [Lukasz Jagiello](https://lukasz.jagiello.org). Write-up: [lukasz.jagiello.org/projects/ctf-skills](https://lukasz.jagiello.org/projects/ctf-skills).
